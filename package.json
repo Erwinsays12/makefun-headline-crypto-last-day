@@ -1,0 +1,1 @@
+{"description":"Writes the newspaper headline from crypto's last day to /output/entry.txt","license":"MIT","name":"makefun-headline-crypto-last-day","private":true,"type":"module","version":"1.0.0"}
